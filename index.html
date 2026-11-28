@@ -2,6 +2,7 @@
 <html lang="zh-CN"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
 <title>素材测速 · 人脸库</title>
 <style>
   *{box-sizing:border-box}
@@ -11,91 +12,93 @@
   .sub{font-size:12px;color:#999;margin:0 0 14px}
   .panel{background:#1c1c1c;border:1px solid #2c2c2c;border-radius:14px;padding:14px;margin-bottom:14px}
   .big{font-size:34px;font-weight:700;color:#e6c766;line-height:1.2}
-  .row{display:flex;gap:18px;font-size:13px;color:#bbb;margin-top:6px;flex-wrap:wrap}
+  .row{display:flex;gap:16px;font-size:13px;color:#bbb;margin-top:6px;flex-wrap:wrap}
   .row b{color:#eee;font-weight:600}
+  .verdict{margin-top:10px;font-size:13px;font-weight:600}
   button{margin-top:12px;width:100%;padding:12px;border:0;border-radius:11px;
     background:#e6c766;color:#1a1a1a;font-size:15px;font-weight:600}
   button:disabled{opacity:.55}
   .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
   figure{margin:0;background:#1c1c1c;border-radius:8px;overflow:hidden}
-  figure img{display:block;width:100%;height:0;padding-top:125%;object-fit:cover;background:#222}
+  figure img{display:block;width:100%;height:0;padding-top:125%;object-fit:cover;background:#242424}
   figcaption{font-size:10px;color:#777;padding:3px 4px;white-space:nowrap;overflow:hidden;
     text-overflow:ellipsis}
   .tip{font-size:12px;color:#888;margin-top:12px;line-height:1.7}
 </style></head>
 <body>
 <h1>素材测速 · 人脸库</h1>
-<p class="sub">GitHub Pages 托管 · 24 张缩略图</p>
+<p class="sub">GitHub Pages 托管 · 24 张缩略图 · 每张约 5.7 KB</p>
 
 <div class="panel">
-  <div class="big" id="tt">待测</div>
+  <div class="big" id="tt">载入中…</div>
   <div class="row">
     <span>平均每张 <b id="avg">—</b></span>
     <span>失败 <b id="bad">—</b></span>
-    <span>单张约 <b>15 KB</b></span>
+    <span>网络 <b id="net">—</b></span>
   </div>
+  <div class="verdict" id="verdict"></div>
   <button id="run">重新测速</button>
 </div>
 
-<div class="grid">
-      <figure><img src="assets/face/t/f000a1c4200.webp" alt="" loading="eager"><figcaption>f000a1c4200</figcaption></figure>
-      <figure><img src="assets/face/t/f000fa12e8d.webp" alt="" loading="eager"><figcaption>f000fa12e8d</figcaption></figure>
-      <figure><img src="assets/face/t/f002475397d.webp" alt="" loading="eager"><figcaption>f002475397d</figcaption></figure>
-      <figure><img src="assets/face/t/f0055f47a20.webp" alt="" loading="eager"><figcaption>f0055f47a20</figcaption></figure>
-      <figure><img src="assets/face/t/f009267e478.webp" alt="" loading="eager"><figcaption>f009267e478</figcaption></figure>
-      <figure><img src="assets/face/t/f009cba9893.webp" alt="" loading="eager"><figcaption>f009cba9893</figcaption></figure>
-      <figure><img src="assets/face/t/f00afdcdc1b.webp" alt="" loading="eager"><figcaption>f00afdcdc1b</figcaption></figure>
-      <figure><img src="assets/face/t/f00caf968d5.webp" alt="" loading="eager"><figcaption>f00caf968d5</figcaption></figure>
-      <figure><img src="assets/face/t/f00d0cfc2f0.webp" alt="" loading="eager"><figcaption>f00d0cfc2f0</figcaption></figure>
-      <figure><img src="assets/face/t/f00f39a3a94.webp" alt="" loading="eager"><figcaption>f00f39a3a94</figcaption></figure>
-      <figure><img src="assets/face/t/f0136826b57.webp" alt="" loading="eager"><figcaption>f0136826b57</figcaption></figure>
-      <figure><img src="assets/face/t/f014adf6c53.webp" alt="" loading="eager"><figcaption>f014adf6c53</figcaption></figure>
-      <figure><img src="assets/face/t/f015317ba06.webp" alt="" loading="eager"><figcaption>f015317ba06</figcaption></figure>
-      <figure><img src="assets/face/t/f018e090442.webp" alt="" loading="eager"><figcaption>f018e090442</figcaption></figure>
-      <figure><img src="assets/face/t/f01adeae4ad.webp" alt="" loading="eager"><figcaption>f01adeae4ad</figcaption></figure>
-      <figure><img src="assets/face/t/f01c9a2b7e8.webp" alt="" loading="eager"><figcaption>f01c9a2b7e8</figcaption></figure>
-      <figure><img src="assets/face/t/f01d2621562.webp" alt="" loading="eager"><figcaption>f01d2621562</figcaption></figure>
-      <figure><img src="assets/face/t/f01d89535c5.webp" alt="" loading="eager"><figcaption>f01d89535c5</figcaption></figure>
-      <figure><img src="assets/face/t/f01dd5f818e.webp" alt="" loading="eager"><figcaption>f01dd5f818e</figcaption></figure>
-      <figure><img src="assets/face/t/f02920397d9.webp" alt="" loading="eager"><figcaption>f02920397d9</figcaption></figure>
-      <figure><img src="assets/face/t/f02977ebdcb.webp" alt="" loading="eager"><figcaption>f02977ebdcb</figcaption></figure>
-      <figure><img src="assets/face/t/f0298caea4d.webp" alt="" loading="eager"><figcaption>f0298caea4d</figcaption></figure>
-      <figure><img src="assets/face/t/f029a34a679.webp" alt="" loading="eager"><figcaption>f029a34a679</figcaption></figure>
-      <figure><img src="assets/face/t/f02a2deb8bc.webp" alt="" loading="eager"><figcaption>f02a2deb8bc</figcaption></figure>
-</div>
+<div class="grid" id="grid"></div>
 
 <p class="tip">
-  看数字：总耗时 3 秒内 = 国内可用；10 秒以上 = 打开图库会很难受。
-  这个页面只是测速用，素材本身就是 AI 服装图库的公开人脸库。
+  看数字：24 张总共 3 秒内 = 国内基本可用；5–10 秒 = 图库会觉得卡；一片灰或打不开 = 这条路走不通。
+  关掉 Wi-Fi 用手机流量再测一次更准。
 </p>
 
 <script>
-const imgs = [...document.querySelectorAll('.grid img')];
-function once(img,{ok,fail}){
-  if(img.complete && img.naturalWidth) return ok();
-  img.addEventListener('load', ok, {once:true});
-  img.addEventListener('error', fail, {once:true});
+const ids = ["f000a1c4200","f000fa12e8d","f002475397d","f0055f47a20","f009267e478","f009cba9893",
+  "f00afdcdc1b","f00caf968d5","f00d0cfc2f0","f00f39a3a94","f0136826b57","f014adf6c53",
+  "f015317ba06","f018e090442","f01adeae4ad","f01c9a2b7e8","f01d2621562","f01d89535c5",
+  "f01dd5f818e","f02920397d9","f02977ebdcb","f0298caea4d","f029a34a679","f02a2deb8bc"];
+
+const grid = document.getElementById('grid');
+const imgs = ids.map((id, i) => {
+  const f = document.createElement('figure');
+  const im = document.createElement('img');
+  im.alt = ''; im.decoding = 'async'; im.loading = 'eager';
+  const cap = document.createElement('figcaption');
+  cap.textContent = i + 1;
+  f.appendChild(im); f.appendChild(cap); grid.appendChild(f);
+  return im;
+});
+
+function verdict(ms){
+  const v = document.getElementById('verdict');
+  if (ms < 3000){ v.textContent = '✅ 这个速度能用'; v.style.color = '#6ddc8a'; }
+  else if (ms < 10000){ v.textContent = '⚠️ 偏慢，图库会有点卡'; v.style.color = '#e6c766'; }
+  else { v.textContent = '❌ 太慢，建议换托管'; v.style.color = '#ff7b72'; }
 }
-document.getElementById('run').onclick = () => {
+
+function run(){
   const btn = document.getElementById('run');
+  const tt = document.getElementById('tt');
   btn.disabled = true;
-  document.getElementById('tt').textContent = '测速中…';
+  tt.textContent = '测速中…';
+  document.getElementById('verdict').textContent = '';
+  const stamp = Date.now();
   let done = 0, bad = 0;
   const t0 = performance.now();
   const fin = () => {
-    done++;
-    if(done < imgs.length) return;
+    if (++done < imgs.length) return;
     const ms = Math.round(performance.now() - t0);
-    document.getElementById('tt').textContent = (ms / 1000).toFixed(1) + ' 秒';
+    tt.textContent = (ms / 1000).toFixed(1) + ' 秒';
     document.getElementById('avg').textContent = Math.round(ms / imgs.length) + ' ms';
     document.getElementById('bad').textContent = bad + ' 张';
+    verdict(ms);
     btn.disabled = false;
   };
-  imgs.forEach(img => {
-    img.src = 'assets/face/t/' + img.dataset.id + '.webp';
-    once(img, {ok: fin, fail: () => { bad++; fin(); }});
+  imgs.forEach((im, i) => {
+    im.onload = fin;
+    im.onerror = () => { bad++; fin(); };
+    // 每次换掉 URL 上的时间戳，避开浏览器缓存，测出来的才是真网速
+    im.src = 'assets/face/t/' + ids[i] + '.webp?t=' + stamp;
   });
-};
-imgs.forEach((img, i) => { img.dataset.id = img.getAttribute('src').split('/').pop().slice(0, -5); });
+}
+document.getElementById('run').onclick = run;
+window.addEventListener('load', () => setTimeout(run, 250));
+document.getElementById('net').textContent =
+  (navigator.connection && navigator.connection.effectiveType) || '未知';
 </script>
 </body></html>
